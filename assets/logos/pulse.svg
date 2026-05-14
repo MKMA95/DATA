@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Pulse Collective">
+  <rect width="240" height="120" rx="20" fill="#1b2130" />
+  <path d="M30 70 L60 70 L75 45 L95 85 L115 55 L130 70 L200 70" stroke="#ff7b54" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="80" y="55" font-family="Segoe UI, sans-serif" font-size="22" fill="#f6f7fb" font-weight="700">Pulse</text>
+</svg>

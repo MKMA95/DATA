@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Verdant Co">
+  <rect width="240" height="120" rx="20" fill="#1b2130" />
+  <path d="M55 75 C55 50, 80 35, 100 40 C95 60, 80 75, 55 75 Z" fill="#43aa8b" />
+  <path d="M105 75 C105 55, 130 40, 155 45 C150 65, 130 80, 105 75 Z" fill="#90be6d" />
+  <text x="85" y="95" font-family="Segoe UI, sans-serif" font-size="20" fill="#f6f7fb" font-weight="700">Verdant</text>
+</svg>
